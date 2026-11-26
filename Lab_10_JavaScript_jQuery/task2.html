@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Lab Task 02</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #eef2f7; text-align: center; margin-top: 60px; }
+    h1 { color: #1e3c72; }
+    button { padding: 10px 20px; background: #1e3c72; color: white; border: none; border-radius: 5px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <h1>Age Calculator</h1>
+  <button onclick="calculateAge()">Calculate Age</button>
+  <p id="result"></p>
+
+  <script>
+    function calculateAge() {
+      var birthYear = prompt("Enter your birth year:");
+      var age = 2026 - birthYear;
+      document.getElementById("result").innerHTML = "Your age is " + age;
+    }
+  </script>
+</body>
+</html>

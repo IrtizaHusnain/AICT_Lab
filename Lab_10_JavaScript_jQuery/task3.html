@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Lab Task 03</title>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <style>
+    body { font-family: Arial, sans-serif; background: #eef2f7; text-align: center; margin-top: 60px; }
+    h1 { color: #1e3c72; }
+    button { padding: 10px 20px; background: #1e3c72; color: white; border: none; border-radius: 5px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <h1>Air University</h1>
+  <p id="msg">Welcome to Air University!</p>
+  <button id="btn">Say Goodbye</button>
+
+  <script>
+    $("#btn").click(function () {
+      $("#msg").text("Goodbye! Best wishes for your future.");
+    });
+  </script>
+</body>
+</html>
