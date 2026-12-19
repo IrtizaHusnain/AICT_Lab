@@ -14,7 +14,7 @@ This repository contains practical lab tasks completed as part of the AICT cours
 Contains the practical tasks and exercises completed as part of Lab 10.
 
 ### Lab 13 – Python and Node.js
-This lab focuses running codes in Python and Node.js.
+This lab focuses on running codes in Python and Node.js.
 
 It includes:
 - Python Programs
